@@ -59,7 +59,7 @@ social:
     link: https://scholar.google.com/citations?user=-sviX2cAAAAJ&hl=en
   - icon: university
     icon_pack: fas
-    link: https://faculty.csu.edu.cn/lizimin/en/index.htm
+    link: https://faculty.csu.edu.cn/lizimin/zh_CN/index.htm
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
