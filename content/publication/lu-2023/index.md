@@ -29,4 +29,12 @@ abstract: In this work, we explore the PT-symmetric quantum Rabi model, which de
   regime and provides insights that can be readily enlarged to a broad class of quantum
   optical systems.
 featured: true
+author_affiliations:
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratories of Nanophotonics and Devices and of Super-Microstructure and Ultrafast Process, School of Physics, Central South University"
+    authors: ["Xilin Lu", "Hui Li", "Jia-Kai Shi", "Li-Bao Fan", "Zi-Min Li"]
+  - institution: "Mathematical Sciences Institute, Australian National University"
+    authors: ["Xilin Lu", "Murray T. Batchelor"]
+  - institution: "Research School of Physics, Australian National University"
+    authors: ["Xilin Lu", "Vladimir Mangazeev"]
+affiliation_source: "https://arxiv.org/abs/2212.06586"
 ---

@@ -18,4 +18,12 @@ abstract: 'The hidden symmetry of the asymmetric quantum Rabi model (AQRM) has r
   for three models: the anisotropic AQRM, the asymmetric Rabi--Stark model (ARSM),
   and the anisotropic ARSM.'
 tags: []
+author_affiliations:
+  - institution: "澳大利亚国立大学物理研究学院理论物理系"
+    authors: ["Xilin Lu", "Zi-Min Li", "Vladimir V. Mangazeev"]
+  - institution: "澳大利亚国立大学数学科学研究所"
+    authors: ["Murray T. Batchelor"]
+  - institution: "重庆大学现代物理中心"
+    authors: ["Murray T. Batchelor"]
+affiliation_source: "https://arxiv.org/abs/2104.14164"
 ---

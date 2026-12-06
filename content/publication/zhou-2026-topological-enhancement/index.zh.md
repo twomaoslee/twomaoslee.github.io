@@ -22,4 +22,7 @@ tags:
 - 非厄米物理
 - 量子计算
 - 量子光学
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室、超微结构与超快过程湖南省重点实验室"
+affiliation_source: "https://arxiv.org/abs/2511.13088"
 ---

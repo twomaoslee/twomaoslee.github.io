@@ -23,6 +23,16 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.41421
 url_pdf: https://iopscience.iop.org/article/10.1088/1751-8121/aebd29/pdf
+author_affiliations:
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratory of Nanophotonics and Devices, School of Physics, Central South University"
+    authors: ["Zi-Min Li", "Long-Jie Li"]
+  - institution: "Instituto de Física Teórica UAM-CSIC and Quantum Advance Center Research, Madrid"
+    authors: ["German Sierra"]
+  - institution: "Mathematical Sciences Institute, Australian National University"
+    authors: ["Murray T. Batchelor"]
+  - institution: "Centre for Modern Physics, Chongqing University"
+    authors: ["Murray T. Batchelor"]
+affiliation_source: "https://arxiv.org/abs/2610.41421"
 ---
 
 Published online in **Journal of Physics A: Mathematical and Theoretical** on **3 November 2026**.

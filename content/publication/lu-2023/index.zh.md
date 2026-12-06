@@ -20,4 +20,12 @@ tags:
 - 非厄米物理
 - 量子光学
 featured: true
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室、超微结构与超快过程湖南省重点实验室"
+    authors: ["Xilin Lu", "Hui Li", "Jia-Kai Shi", "Li-Bao Fan", "Zi-Min Li"]
+  - institution: "澳大利亚国立大学数学科学研究所"
+    authors: ["Xilin Lu", "Murray T. Batchelor"]
+  - institution: "澳大利亚国立大学物理研究学院"
+    authors: ["Xilin Lu", "Vladimir Mangazeev"]
+affiliation_source: "https://arxiv.org/abs/2212.06586"
 ---

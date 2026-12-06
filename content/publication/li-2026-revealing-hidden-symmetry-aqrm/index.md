@@ -25,6 +25,12 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2611.28677
 url_pdf: https://arxiv.org/pdf/2611.28677
+author_affiliations:
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratories of Nanophotonics and Devices and of Super-Microstructure and Ultrafast Process, School of Physics, Central South University"
+    authors: ["Zi-Min Li", "Zi-Cheng Liu", "Long-Jie Li", "Xuan Zou", "Jin-Xiang Fu"]
+  - institution: "Mathematical Sciences Institute, Australian National University"
+    authors: ["Xilin Lu", "Murray T. Batchelor"]
+affiliation_source: "https://arxiv.org/abs/2611.28677"
 ---
 
 Preprint: [arXiv:2611.28677](https://arxiv.org/abs/2611.28677).

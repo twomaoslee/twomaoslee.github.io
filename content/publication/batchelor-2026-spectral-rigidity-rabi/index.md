@@ -19,6 +19,14 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2611.38075
 url_pdf: https://arxiv.org/pdf/2611.38075
+author_affiliations:
+  - institution: "Mathematical Sciences Institute, Australian National University"
+    authors: ["Murray T. Batchelor"]
+  - institution: "Centre for Modern Physics, Chongqing University"
+    authors: ["Murray T. Batchelor"]
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratory of Nanophotonics and Devices, School of Physics, Central South University"
+    authors: ["Zi-Min Li"]
+affiliation_source: "https://arxiv.org/abs/2611.38075"
 ---
 
 Preprint: [arXiv:2611.38075](https://arxiv.org/abs/2611.38075).

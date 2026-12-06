@@ -23,6 +23,16 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.41421
 url_pdf: https://iopscience.iop.org/article/10.1088/1751-8121/aebd29/pdf
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室"
+    authors: ["Zi-Min Li", "Long-Jie Li"]
+  - institution: "马德里 UAM-CSIC 理论物理研究所及 Quantum Advance Center Research"
+    authors: ["German Sierra"]
+  - institution: "澳大利亚国立大学数学科学研究所"
+    authors: ["Murray T. Batchelor"]
+  - institution: "重庆大学现代物理中心"
+    authors: ["Murray T. Batchelor"]
+affiliation_source: "https://arxiv.org/abs/2610.41421"
 ---
 
 论文于 **2026 年 11 月 3 日**在线发表于 **Journal of Physics A: Mathematical and Theoretical**。

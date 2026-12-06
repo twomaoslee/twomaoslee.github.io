@@ -20,6 +20,23 @@
     <p class="pub-abstract">{{ .Params.abstract | markdownify }}</p>
     {{ end }}
 
+    {{ with .Params.author_affiliations }}
+    <section class="mb-4" aria-labelledby="publication-affiliations">
+      <h3 id="publication-affiliations">{{ if eq $.Language.Lang "zh" }}作者单位{{ else }}Author affiliations{{ end }}</h3>
+      <ul class="publication-affiliations mb-2">
+        {{ range . }}
+        <li>
+          {{ with .authors }}<span class="affiliation-authors">{{ delimit . ", " }}</span>{{ if eq $.Language.Lang "zh" }}：{{ else }}: {{ end }}{{ end }}
+          {{ .institution }}
+        </li>
+        {{ end }}
+      </ul>
+      {{ with $.Params.affiliation_source }}
+      <small><a href="{{ . }}">{{ if eq $.Language.Lang "zh" }}署名来源{{ else }}Affiliation source{{ end }}</a></small>
+      {{ end }}
+    </section>
+    {{ end }}
+
     {{/* If the type is Uncategorized, hide the type. */}}
     {{ if $pub_type_display }}
     <div class="row">

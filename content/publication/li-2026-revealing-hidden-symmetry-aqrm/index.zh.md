@@ -25,6 +25,12 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2611.28677
 url_pdf: https://arxiv.org/pdf/2611.28677
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室、超微结构与超快过程湖南省重点实验室"
+    authors: ["Zi-Min Li", "Zi-Cheng Liu", "Long-Jie Li", "Xuan Zou", "Jin-Xiang Fu"]
+  - institution: "澳大利亚国立大学数学科学研究所"
+    authors: ["Xilin Lu", "Murray T. Batchelor"]
+affiliation_source: "https://arxiv.org/abs/2611.28677"
 ---
 
 预印本：[arXiv:2611.28677](https://arxiv.org/abs/2611.28677)。

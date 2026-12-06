@@ -29,6 +29,9 @@ links:
 - name: arXiv 预印本
   url: https://arxiv.org/abs/2607.10334
 url_pdf: https://journals.aps.org/pra/pdf/10.1103/pd42-lb7j
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室、超微结构与超快过程湖南省重点实验室"
+affiliation_source: "https://arxiv.org/abs/2607.10334"
 ---
 
 **论文已于 2026 年 11 月 20 日正式发表于 Physical Review A 114(5), 053722 (2026)。**

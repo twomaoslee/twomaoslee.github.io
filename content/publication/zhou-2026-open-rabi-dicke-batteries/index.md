@@ -24,6 +24,9 @@ tags:
 - Quantum Batteries
 - Open Quantum Systems
 - Quantum Optics
+author_affiliations:
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratories of Nanophotonics and Devices and of Super-Microstructure and Ultrafast Process, School of Physics, Central South University"
+affiliation_source: "https://arxiv.org/abs/2610.26126"
 ---
 
 **Published in Physical Review A 114, 043701 on 1 October 2026.**

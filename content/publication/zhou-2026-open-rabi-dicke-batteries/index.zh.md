@@ -24,6 +24,9 @@ tags:
 - 量子电池
 - 开放量子系统
 - 量子光学
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室、超微结构与超快过程湖南省重点实验室"
+affiliation_source: "https://arxiv.org/abs/2610.26126"
 ---
 
 **本文于 2026 年 10 月 1 日正式发表于 Physical Review A 114, 043701。**

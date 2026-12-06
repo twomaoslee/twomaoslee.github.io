@@ -19,6 +19,14 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2611.38075
 url_pdf: https://arxiv.org/pdf/2611.38075
+author_affiliations:
+  - institution: "澳大利亚国立大学数学科学研究所"
+    authors: ["Murray T. Batchelor"]
+  - institution: "重庆大学现代物理中心"
+    authors: ["Murray T. Batchelor"]
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室"
+    authors: ["Zi-Min Li"]
+affiliation_source: "https://arxiv.org/abs/2611.38075"
 ---
 
 预印本：[arXiv:2611.38075](https://arxiv.org/abs/2611.38075)。

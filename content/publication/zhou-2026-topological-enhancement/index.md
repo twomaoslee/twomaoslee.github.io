@@ -22,4 +22,7 @@ tags:
 - Non-Hermitian Physics
 - Quantum Computing
 - Quantum Optics
+author_affiliations:
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratories of Nanophotonics and Devices and of Super-Microstructure and Ultrafast Process, School of Physics, Central South University"
+affiliation_source: "https://arxiv.org/abs/2511.13088"
 ---

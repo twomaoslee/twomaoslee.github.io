@@ -23,4 +23,10 @@ links:
 - name: arXiv
   url: https://arxiv.org/abs/2610.28415
 url_pdf: https://arxiv.org/pdf/2610.28415
+author_affiliations:
+  - institution: "中南大学物理学院量子物理研究所、纳米光子学与器件湖南省重点实验室、超微结构与超快过程湖南省重点实验室"
+    authors: ["Long-Jie Li", "Li-Li Gao", "Zi-Cheng Liu", "Zi-Min Li"]
+  - institution: "澳大利亚国立大学数学科学研究所"
+    authors: ["Murray T. Batchelor"]
+affiliation_source: "https://arxiv.org/abs/2610.28415"
 ---

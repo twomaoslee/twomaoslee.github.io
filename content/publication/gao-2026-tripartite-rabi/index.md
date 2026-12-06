@@ -29,6 +29,9 @@ links:
 - name: arXiv Preprint
   url: https://arxiv.org/abs/2607.10334
 url_pdf: https://journals.aps.org/pra/pdf/10.1103/pd42-lb7j
+author_affiliations:
+  - institution: "Institute of Quantum Physics and Hunan Key Laboratories of Nanophotonics and Devices and of Super-Microstructure and Ultrafast Process, School of Physics, Central South University"
+affiliation_source: "https://arxiv.org/abs/2607.10334"
 ---
 
 **Published in Physical Review A 114(5), 053722 (2026) on 20 November 2026.**
