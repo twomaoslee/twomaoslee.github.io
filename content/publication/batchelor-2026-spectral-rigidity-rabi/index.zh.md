@@ -3,7 +3,7 @@ title: "Spectral rigidity beyond Braak's conjecture in the quantum Rabi model"
 authors:
 - Murray T. Batchelor
 - Zi-Min Li
-date: '2026-11-26'
+date: '2026-11-26T10:50:48Z'
 publishDate: '2026-11-26T10:50:48Z'
 publication_types:
 - manuscript
