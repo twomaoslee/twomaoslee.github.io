@@ -67,6 +67,8 @@
             {{- $journal := .Params.publication | markdownify -}}
             {{- if and (eq $pub_type_csl "article-journal") (findRE `^10\.[0-9]{4,9}/[^[:space:]]+$` $doi) (not (hasPrefix (lower $doi) "10.48550/arxiv.")) (not (partial "functions/is-unpublished-publication" .)) -}}
             <a class="publication-journal-link" href="{{ printf "https://doi.org/%s" $doi }}">{{ $journal }}</a>
+            {{- else if .Params.publication_url -}}
+            <a class="publication-journal-link" href="{{ .Params.publication_url }}">{{ $journal }}</a>
             {{- else -}}
             {{ $journal }}
             {{- end -}}

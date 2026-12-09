@@ -5,6 +5,8 @@
 {{ with $item.Params.doi }}
   {{ $publication_link = printf "https://doi.org/%s" . }}
   {{ $publication_target = "target=\"_blank\" rel=\"noopener\"" }}
+{{ else }}
+  {{ with $item.Params.publication_url }}{{ $publication_link = . }}{{ end }}
 {{ end }}
 
 <article class="pub-list-item view-publication-rows">
