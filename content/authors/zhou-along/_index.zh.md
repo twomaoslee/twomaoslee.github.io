@@ -17,3 +17,5 @@ highlight_name: false
 ---
 
 周阿龙是课题组21级博士生，研究方向为量子电池和非厄米物理。
+
+邮箱： [alongzhou10@163.com](mailto:alongzhou10@163.com)
