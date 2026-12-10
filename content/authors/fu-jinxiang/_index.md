@@ -14,3 +14,5 @@ highlight_name: false
 ---
 
 Jinxiang Fu is an MSc student enrolled in 2026.
+
+Email: [2522375004@qq.com](mailto:2522375004@qq.com)

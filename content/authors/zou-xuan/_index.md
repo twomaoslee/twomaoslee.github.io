@@ -14,3 +14,5 @@ highlight_name: false
 ---
 
 Xuan Zou is an MSc student enrolled in 2026.
+
+Email: [3343619322@qq.com](mailto:3343619322@qq.com)

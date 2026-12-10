@@ -15,3 +15,5 @@ avatar_anchor: Top
 ---
 
 郭正浩是课题组24级本科生。
+
+邮箱： [1406240403@csu.edu.cn](mailto:1406240403@csu.edu.cn)

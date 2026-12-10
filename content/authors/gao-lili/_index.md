@@ -13,3 +13,5 @@ highlight_name: false
 ---
 
 Lili Gao is an MSc graduate of the group from the 2023 entry cohort and now works at BYD Semiconductor. Her research in the group focused on quantum entanglement and quantum optics.
+
+Email: [gaoll518@163.com](mailto:gaoll518@163.com)

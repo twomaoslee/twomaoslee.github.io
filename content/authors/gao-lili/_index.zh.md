@@ -13,3 +13,5 @@ highlight_name: false
 ---
 
 高丽丽为课题组23级硕士生，已毕业，现就职于比亚迪半导体公司。在组期间研究量子纠缠和量子光学。
+
+邮箱： [gaoll518@163.com](mailto:gaoll518@163.com)
