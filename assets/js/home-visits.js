@@ -4,8 +4,8 @@
   if (!["/", "/zh/", "/en/"].includes(location.pathname)) return;
   box.dataset.started = "true";
   const footer = box.closest("footer");
-  const credit = footer && footer.querySelector(":scope > .powered-by:last-child");
-  if (credit && credit !== box) {
+  const credit = footer && footer.querySelector(".copyright-license-text");
+  if (credit) {
     const row = document.createElement("div");
     row.className = "home-footer-row";
     credit.before(row);

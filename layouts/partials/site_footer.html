@@ -1,0 +1,4 @@
+<footer class="site-footer">
+  {{ partial "blox-core/functions/get_hook" (dict "hook" "footer-start" "context" .) }}
+  {{ partial (printf "components/footers/%s.html" (site.Params.footer.block | default "minimal")) . }}
+</footer>
