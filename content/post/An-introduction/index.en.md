@@ -23,25 +23,25 @@ To address these questions, we combine analytical derivations, numerical calcula
 
 The quantum Rabi model provides a compact description of the interaction between a two-level system and a single-mode field. In the strong- and ultrastrong-coupling regimes, however, it exhibits rich structures such as hidden symmetries, level crossings, geometric phases, and nontrivial dynamics. We develop exact and approximate analytical methods and extend them to asymmetric, anisotropic, multiqubit, and open-system settings.
 
-[Learn more: Ultrastrong Light-Matter Coupling](/project/quantum-rabi-models/)
+[Learn more: Ultrastrong Light-Matter Coupling](/en/project/quantum-rabi-models/)
 
 ### 2. Open Quantum Systems and Non-Hermitian Dynamics
 
 Real quantum systems can never be completely isolated from their environments. Relaxation, dissipation, noise, and measurement can destroy coherence, but they can also generate new steady states, dynamical phase transitions, and characteristic timescales. We study PT symmetry, exceptional points, Liouvillian spectra, and the interplay between gain, loss, and quantum coherence, with the aim of understanding when the environment acts as a disturbance and when it can become a useful resource for control.
 
-[Learn more: Non-Hermitian Physics and Open Quantum Systems](/project/non-hermitian-quantum-optics/)
+[Learn more: Non-Hermitian Physics and Open Quantum Systems](/en/project/non-hermitian-quantum-optics/)
 
 ### 3. Quantum Entanglement, Quantum Chaos, and State Preparation
 
 In many-body and multiqubit systems, entanglement is not distributed uniformly across the spectrum. Symmetries, avoided crossings, and dynamical pathways determine which states can be prepared efficiently and which entanglement structures remain robust against parameter errors. By combining spectral analysis, entanglement measures, and finite-time dynamics, we investigate how static spectral structures can guide the design of quantum-state-preparation protocols.
 
-[Learn more: Quantum Chaos and Entanglement Dynamics](/project/quantum-chaos-entanglement/)
+[Learn more: Quantum Chaos and Entanglement Dynamics](/en/project/quantum-chaos-entanglement/)
 
 ### 4. Quantum Batteries and Quantum Thermodynamics
 
 Quantum thermodynamics examines how energy, work, and heat are transformed in microscopic quantum systems, and how coherence, entanglement, and open-system dynamics affect these processes. Quantum batteries provide a concrete setting for exploring these questions: beyond stored energy, one must also consider charging power, extractable work, stability, and the effects of dissipation. We study how ultrastrong light-matter coupling, topological edge states, and open-system pumping modify charging dynamics, while distinguishing genuine quantum advantages from improvements caused simply by additional external input.
 
-[Learn more: Quantum Batteries](/project/quantum-batteries/)
+[Learn more: Quantum Batteries](/en/project/quantum-batteries/)
 
 ## How We Conduct Research
 
@@ -71,4 +71,4 @@ Throughout this process, we value solid foundations and verifiable calculations,
 
 ## Discussion and Collaboration
 
-We welcome discussions and collaborations in quantum optics, open quantum systems, non-Hermitian physics, quantum entanglement, and quantum energy science. You can also learn more about our [group members](/#team), [publications](/publication/), and [contact information](/#contact).
+We welcome discussions and collaborations in quantum optics, open quantum systems, non-Hermitian physics, quantum entanglement, and quantum energy science. You can also learn more about our [group members](/en/#team), [publications](/en/publication/), and [contact information](/en/#contact).

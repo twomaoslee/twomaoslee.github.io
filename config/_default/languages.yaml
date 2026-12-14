@@ -5,12 +5,12 @@
 en:
   languageCode: en-us
   languageName: English
-  weight: 1
+  weight: 2
 zh:
   languageCode: zh-Hans
   languageName: 中文
   title: 李梓民
-  weight: 2
+  weight: 1
   params:
     description: 李梓民，中南大学物理学院副教授，研究方向包括量子光学、开放量子系统、非厄米物理和量子计算。
     marketing:

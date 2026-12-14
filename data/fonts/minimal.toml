@@ -1,0 +1,6 @@
+name = "Minimal"
+google_fonts = ""
+heading_font = "Montserrat"
+body_font = "Roboto"
+nav_font = "Roboto"
+mono_font = "Roboto Mono"

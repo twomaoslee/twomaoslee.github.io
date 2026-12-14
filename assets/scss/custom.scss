@@ -1,3 +1,12 @@
+@each $name, $file in ("Montserrat": "montserrat-latin-wght", "Roboto": "roboto-latin-wght", "Roboto Mono": "roboto-mono-latin-400") {
+  @font-face {
+    font-family: $name;
+    src: url("/vendor/fonts/#{$file}-normal.woff2") format("woff2");
+    font-weight: if($name == "Roboto Mono", 400, 100 900);
+    font-display: swap;
+  }
+}
+
 #navbar-main .courses-menu > .dropdown-menu {
   margin-top: 0;
 }
