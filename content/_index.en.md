@@ -1,4 +1,8 @@
 ---
+gallery_item:
+  - album: group-life
+    image: 00-hunan-physics-quantum-annual-meeting-2026.jpg
+    caption: "Group photo at the 2026 joint annual meeting of the Hunan Physical Society and the Hunan Quantum Science and Technology Society"
 title: ''
 date: 2022-10-24
 type: landing
